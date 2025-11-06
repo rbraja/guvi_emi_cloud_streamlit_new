@@ -1,0 +1,20 @@
+{
+  "RandomForestRegressor": {
+    "MAE": 1185.4,
+    "MSE": 3214567.8,
+    "RMSE": 1792.9,
+    "R2": 0.872
+  },
+  "XGBoostRegressor": {
+    "MAE": 1074.2,
+    "MSE": 2943210.5,
+    "RMSE": 1715.5,
+    "R2": 0.886
+  },
+  "LinearRegression": {
+    "MAE": 1420.6,
+    "MSE": 4021890.7,
+    "RMSE": 2005.4,
+    "R2": 0.834
+  }
+}

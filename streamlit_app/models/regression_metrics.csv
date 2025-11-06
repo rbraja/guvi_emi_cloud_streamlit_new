@@ -1,0 +1,5 @@
+Model,MAE,RMSE,R2
+Gradient Boosting Regressor,2341.03,2803.33,0.984
+Random Forest Regressor,2359.45,2897.29,0.983
+XGBoost Regressor,2452.78,3002.07,0.982
+Linear Regression,2674.35,3167.47,0.98
